@@ -21,6 +21,16 @@ HTML だけで作った、スマホ修理の受付ページです。
 | 修理の流れ | 受付 → 診断 → 見積もり → 修理 → お渡し | `ol`、`li` |
 | 修理受付 | OS・ブランド・機種・症状・詳細・連絡先を入力するフォーム | `form`、`fieldset`、`legend`、`label` |
 
+## 画面
+
+### ページ上部（サイト名・ナビゲーション・サービス）
+
+![ページ上部：サイト名、ナビゲーション、見出し、4つのサービス](screenshots/01-top.png)
+
+### 修理の流れと修理受付フォーム
+
+![修理の流れ（番号付きリスト）と修理受付フォーム](screenshots/02-flow-form.png)
+
 ## 使用技術・ツール
 
 - HTML5（CSS・JavaScript・PHP はまだ使っていません）
@@ -62,6 +72,20 @@ body
 | 3 | メールアドレスに「abc」を入力 | 「@」がないというメッセージが出る | ✅ |
 | 4 | 電話番号に「123」を入力 | 形式エラーと title のヒントが出る | ✅ |
 | 5 | W3C Nu Html Checker | エラー・警告 0 | ✅ |
+
+### テストのスクリーンショット
+
+**テスト1：何も入力せずに送信** — 最初の必須項目（OS）でメッセージが表示される
+
+![何も入力せずに送信したときの必須メッセージ](screenshots/03-required.png)
+
+**テスト2：DevTools の Payload** — `name` と `value` の組み合わせで、POST で送信されている
+
+![DevTools の Network タブで確認した Payload（Form data）](screenshots/04-payload.png)
+
+**テスト5：W3C Nu Html Checker** — エラー・警告 0
+
+![W3C Nu Html Checker の結果：エラー・警告なし](screenshots/05-w3c.png)
 
 ## セキュリティで考えたこと
 
