@@ -1,0 +1,32 @@
+/* element selector: every p */
+p {
+    color: #7c3aed;
+}
+
+/* class selector: every element with class="note" */
+.note {
+    background-color: #fef9c3;
+}
+
+/* id selector: only the one element with id="notice" */
+#notice {
+    font-weight: bold;
+}
+
+/* descendant selector: only a inside nav */
+nav a {
+    color: #16a34a;
+}
+
+/* conflict test: all three rules set color */
+#notice {
+    color: #dc2626;
+}
+
+.note {
+    color: #2563eb;
+}
+
+p {
+    color: #ea580c;
+}
