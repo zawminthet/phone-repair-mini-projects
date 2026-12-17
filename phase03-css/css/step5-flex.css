@@ -1,0 +1,39 @@
+/* header: logo on the left, menu on the right */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+/* menu: 3 items side by side with an exact gap */
+.menu {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    padding-left: 0;
+}
+
+/* menu links: a box that fills each item */
+.menu a {
+    display: block;
+    padding: 8px 12px;
+    background-color: #dbeafe;
+}
+
+/* repair flow: 5 steps side by side */
+.flow {
+    display: flex;
+    gap: 8px;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+/* each step: same width, centered text, a box */
+.flow li {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    background-color: #eff6ff;
+    border: 1px solid #94a3b8;
+}
