@@ -1,0 +1,30 @@
+/* menu list: remove the bullets and the default left space */
+nav ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* menu items: side by side instead of stacked */
+nav li {
+    display: inline-block;
+}
+
+/* menu links: a bigger area that is easy to tap */
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #dbeafe;
+}
+
+/* scroll test: make each section tall so the page can scroll */
+section {
+    min-height: 600px;
+}
+
+/* header: stays at the top while scrolling */
+.site-header {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    border-bottom: 1px solid #cbd5e1;
+}
