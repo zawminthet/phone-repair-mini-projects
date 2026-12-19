@@ -1,0 +1,38 @@
+/* color palette: name each color once */
+:root {
+    --color-main: #1d4ed8;
+    --color-bg: #f1f5f9;
+    --color-card: #ffffff;
+    --color-border: #cbd5e1;
+    --color-text: #1e293b;
+}
+
+/* page: colors, font and line spacing */
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: "Hiragino Sans", Meiryo, sans-serif;
+    line-height: 1.8;
+}
+
+/* section headings: main color */
+h2 {
+    color: var(--color-main);
+}
+
+/* card: white box with a thin border */
+.card {
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+}
+
+/* button: main color, white text, same font as page */
+button {
+    padding: 12px 24px;
+    border: none;
+    background-color: var(--color-main);
+    color: #ffffff;
+    font: inherit;
+}
