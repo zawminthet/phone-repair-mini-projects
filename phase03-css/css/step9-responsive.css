@@ -1,0 +1,36 @@
+/* cards area: 1 column on phones (default) */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+/* each card: a box (same idea as step 3) */
+.card {
+    padding: 16px;
+    background-color: #eff6ff;
+    border: 1px solid #94a3b8;
+}
+
+/* inside a card, only padding controls the top and bottom space */
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+/* tablet (600px and wider): 2 columns */
+@media (min-width: 600px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* PC (960px and wider): 4 columns */
+@media (min-width: 960px) {
+    .cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
