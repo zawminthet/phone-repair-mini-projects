@@ -1,0 +1,71 @@
+/* colors used in this form */
+:root {
+    --color-main: #1d4ed8;
+    --color-border: #94a3b8;
+    --color-error: #dc2626;
+}
+
+/* form: not wider than 480px */
+.form {
+    max-width: 480px;
+}
+
+/* one row (label + box): space below */
+.form div {
+    margin-bottom: 16px;
+}
+
+/* row label: own line above the box */
+.form div label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* boxes: full width, same font, easy to tap */
+.form div input,
+.form div select,
+.form div textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+/* OS group: same border style as the boxes */
+.form fieldset {
+    margin: 0 0 16px 0;
+    padding: 8px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+}
+
+/* radio label: space before the next radio */
+.form fieldset label {
+    margin-right: 16px;
+}
+
+/* send button: main color, white text */
+.form button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--color-main);
+    color: #ffffff;
+    font: inherit;
+}
+
+/* box being typed in: blue outline */
+.form div input:focus,
+.form div select:focus,
+.form div textarea:focus {
+    border-color: var(--color-main);
+    outline: 2px solid var(--color-main);
+}
+
+/* box the user filled wrongly: red border */
+.form div input:user-invalid,
+.form div select:user-invalid {
+    border-color: var(--color-error);
+}
